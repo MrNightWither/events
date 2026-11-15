@@ -378,6 +378,7 @@
     .page-head img, .skel-card::after, .tag.heute { animation: none !important; }
   }
 </style>
+<link rel="stylesheet" href="auftritt.css?v=20261115a">
 </head>
 <body>
 
@@ -399,9 +400,12 @@
 
   <div class="page-head">
     <img src="crown.webp" alt="" width="261" height="287">
-    <h1 class="page-title">Events &amp; News</h1>
-    <p class="page-sub">Turniere, Verlosungen und Streams</p>
+    <p class="page-eyebrow">NightWither Unity</p>
+    <h1 class="page-title">Events <span class="gold">&amp; News</span></h1>
+    <p class="page-sub">Streams, Community-Abende und besondere Anlässe</p>
   </div>
+
+  <div class="band" aria-hidden="true"><div class="band-in"><div class="band-track" id="bandTrack"></div></div></div>
 
   <div id="loading" class="skel" aria-live="polite" aria-busy="true">
     <span class="skel-card"></span>
@@ -426,7 +430,7 @@
   </section>
 
   <div id="emptyState" class="empty" hidden>
-    <h2>Gerade ist es still</h2>
+    <h2>Gerade ist es <span class="gold">still</span></h2>
     <p>Aktuell steht kein Event an. Auf dem Discord Server erfährst du als Erstes, wenn das nächste kommt.</p>
   </div>
 
@@ -505,6 +509,7 @@
 </div>
 
 <script src="events.js?v=20260921a"></script>
+<script src="auftritt.js?v=20261115a"></script>
 
 </body>
 </html>
